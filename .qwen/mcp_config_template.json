@@ -1,0 +1,45 @@
+{
+  "mcpServers": {
+    "filesystem": {
+      "command": "npx",
+      "args": ["-y", "@modelcontextprotocol/server-filesystem", "--allowed-directories", "{VAULT_ROOT}"],
+      "description": "File system access for the AI Employee Vault"
+    },
+    "email": {
+      "command": "node",
+      "args": ["{SCRIPT_DIR}/email-mcp/index.js"],
+      "env": {
+        "GMAIL_CREDENTIALS": "{SCRIPT_DIR}/credentials/gmail_credentials.json"
+      },
+      "description": "Gmail integration for sending and drafting emails",
+      "disabled": true
+    },
+    "browser": {
+      "command": "npx",
+      "args": ["-y", "@anthropic/browser-mcp"],
+      "env": {
+        "HEADLESS": "true"
+      },
+      "description": "Browser automation for payment portals and web interactions",
+      "disabled": true
+    },
+    "calendar": {
+      "command": "npx",
+      "args": ["-y", "@modelcontextprotocol/server-google-calendar"],
+      "env": {
+        "GOOGLE_CREDENTIALS": "{SCRIPT_DIR}/credentials/google_credentials.json"
+      },
+      "description": "Google Calendar integration for scheduling",
+      "disabled": true
+    }
+  },
+  "notes": {
+    "setup": [
+      "1. Copy this file to ~/.config/claude-code/mcp.json",
+      "2. Replace {VAULT_ROOT} with your actual vault path",
+      "3. Replace {SCRIPT_DIR} with the path to .qwen/skills",
+      "4. For disabled servers: set up credentials and change 'disabled' to false"
+    ],
+    "security": "MCP servers have access to sensitive operations. Review approval requests before enabling automated actions."
+  }
+}

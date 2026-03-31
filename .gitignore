@@ -1,0 +1,55 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+*.egg-info/
+dist/
+build/
+
+# State files
+.qwen/*_state.json
+.qwen/ralph_state/
+.qwen/orchestrator_log.json
+.qwen/settings.json.orig
+
+# Session data
+.whatsapp_session/
+.qwen/whatsapp_session/
+
+# Credentials (keep templates)
+credentials.json
+token.json
+*.key
+*.secret
+
+# Logs
+*.log
+logs/
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Obsidian
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+.obsidian/appearance.json
+
+# Task files (optional - uncomment to exclude task state)
+# Tasks/*.md
+
+# Done folder contents (optional - uncomment to exclude completed tasks)
+# Done/*.md

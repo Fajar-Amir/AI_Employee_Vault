@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python *)",
+      "Bash(mkdir *)"
+    ]
+  },
+  "$version": 3
+}

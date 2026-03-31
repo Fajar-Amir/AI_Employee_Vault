@@ -1,0 +1,17 @@
+# AI Employee Vault - Python Dependencies
+
+# Core dependencies (always required)
+watchdog>=3.0.0
+
+# Gmail Watcher (optional)
+# Install with: pip install -r requirements.txt --extra-index-url https://pypi.org/simple
+google-api-python-client>=2.100.0
+google-auth-httplib2>=0.1.0
+google-auth-oauthlib>=1.0.0
+
+# WhatsApp Watcher (optional)
+# Install with: pip install playwright && playwright install
+playwright>=1.40.0
+
+# Development (optional)
+# pytest>=7.0.0
